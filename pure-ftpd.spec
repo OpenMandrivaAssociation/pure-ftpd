@@ -1,6 +1,6 @@
 Summary:	Lightweight, fast and secure FTP server
 Name:		pure-ftpd
-Version:	1.0.54
+Version:	1.0.55
 Release:	1
 License:	GPLv2
 Group:		System/Servers
