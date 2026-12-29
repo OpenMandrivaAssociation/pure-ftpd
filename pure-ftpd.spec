@@ -19,7 +19,7 @@ BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:	mysql-devel
 BuildRequires:	pam-devel
-BuildRequires:	openldap-devel
+BuildRequires:	pkgconfig(ldap)
 BuildRequires:	postgresql-devel
 BuildRequires:	pkgconfig(openssl)
 Requires(post,preun,pre,postun):	rpm-helper
